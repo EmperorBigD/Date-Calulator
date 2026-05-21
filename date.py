@@ -26,8 +26,10 @@ if Title == 'Select...':
 
 if Title == 'Trade':
     End_date = add_working_days(Start_date, 14)
-    st.write(f"END Date: {End_date}")
+    formatted_date = End_date.strftime("%d - %b - %Y")
+    st.write(f"END Date: {formatted_date}")
 
 if Title == 'Adv':
     End_date = add_working_days(Start_date, 30)
-    st.write(f"END Date: {End_date}")
+    formatted_date = End_date.strftime("%d - %b - %Y")
+    st.write(f"END Date: {formatted_date}")
